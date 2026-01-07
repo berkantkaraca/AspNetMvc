@@ -1,0 +1,31 @@
+
+@using MVC_DataTransfer.Models.ViewModels
+@model List<ProductViewModel>
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+
+<table class="table">
+    <thead>
+        <tr>
+            <th scope="col">#</th>
+            <th scope="col">Name</th>
+            <th scope="col">Price</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+              
+                <td>@item.Name</td>
+                <td>@item.Price</td>
+            </tr>
+        }
+     
+    </tbody>
+</table>
+

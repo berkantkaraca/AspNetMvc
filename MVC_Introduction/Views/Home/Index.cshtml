@@ -1,0 +1,14 @@
+﻿<!--External Css binding-->
+
+
+<!--Razor View Engine-->
+@model List<string>
+
+<h1>Anasayfa</h1>
+
+<ul>
+    @foreach (var item in Model)
+    {
+        <li>@item</li>
+    }
+</ul>

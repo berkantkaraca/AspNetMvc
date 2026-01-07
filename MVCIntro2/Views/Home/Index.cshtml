@@ -1,0 +1,49 @@
+﻿<h1>Razor View Engine</h1>
+
+@*
+Razor View Engine, MVC'nin mevcutta kullanmakta oldugu bir görüntüleme motorudur. Bu görüntüleme motoru sayesinde cshtml uzantılı sayfalarınızda C# dilinde kodlar yazabilir ve Browser'larınızın bunları HTML olarak render edebilmesini mümkün kılarsınız.
+
+Razor ifadeleri @ sembolü ile baslatılır. Tek satırlık Razor ifadelerinde bosluk bıraktıgınız anda HTML'e geri dönersiniz.
+
+Tek satırlık Razor View ifadelerinde noktalı virgül kullanılmaz.
+
+Fakat biz her zaman tek satırlık bir C# ifadesi kullanmak istemeyebiliriz. Bu tarz ifadeler verilecek ise bunlar Razor blogunda acılır.
+
+Aynı zamanda eger tek satırlık bir ifadeyi bir komut dizisi halinde vermek istiyorsanız @'ten sonra normal parantezleri kullanma imkanınız da vardır. Tabii ki burada anlamsallıgın bozulmamasına dikkat etmelisiniz.
+
+Bir Razor blogunda tekrar HTML'e gecmeniz mümkündür. Bir Razor blogu icerisinde bir HTML tag'i actıgınız anda o tagler arasında HTML'e dönersiniz. Html Tag'inden cıktıgınız anda tekrar C#'a dönersiniz. O ilgili HTML tag'i icerisinde tekrar C# kullanmak istiyorsanız tekrar @ sembolü acmanız gerekir.
+*@
+
+@DateTime.Now
+
+@{
+    int a = 2;
+    int b = 3;
+
+    <h1>a degişkeninin degeri : @a  </h1>
+}
+
+@for (int i = 0; i < 10; i++)
+{
+    <h1>Hello World</h1>
+}
+
+@if (true)
+{
+
+}
+else
+{
+
+}
+
+<hr />
+
+@for (int i = 1; i < 11; i++)
+{
+    for (int j = 1; j < 11; j++)
+    {
+        <p>@($"{i}x{j}={i * j}")</p>
+    }
+    <hr />
+}
