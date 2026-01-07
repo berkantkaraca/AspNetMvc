@@ -1,16 +1,19 @@
 <Solution>
   <Folder Name="/1-MVCIntro/">
-    <Project Path="MVCIntro/MVCIntro.csproj" />
-    <Project Path="MVCIntro2/MVCIntro2.csproj" />
-    <Project Path="MVC_Introduction/MVC_Introduction.csproj" />
+    <Project Path="1-MVCIntro/MVCIntro/MVCIntro.csproj" />
+    <Project Path="1-MVCIntro/MVCIntro2/MVCIntro2.csproj" />
+    <Project Path="1-MVCIntro/MVC_Introduction/MVC_Introduction.csproj" />
   </Folder>
   <Folder Name="/2-ModelSending/">
-    <Project Path="ModelSending/ModelSending.csproj" />
+    <Project Path="2-ModelSending/ModelSending/ModelSending.csproj" />
   </Folder>
   <Folder Name="/3-ScopedTransientSingleton/">
-    <Project Path="ScopedTransientSingleton/ScopedTransientSingleton.csproj" />
+    <Project Path="3-ScopedTransientSingleton/ScopedTransientSingleton/ScopedTransientSingleton.csproj" />
   </Folder>
   <Folder Name="/4-DataTransfer/">
-    <Project Path="MVC_DataTransfer/MVC_DataTransfer.csproj" />
+    <Project Path="4-DataTransfer/MVC_DataTransfer/MVC_DataTransfer.csproj" />
+  </Folder>
+  <Folder Name="/5-Identity/">
+    <Project Path="5-Identity/MVC_Identity/MVC_Identity.csproj" />
   </Folder>
 </Solution>
