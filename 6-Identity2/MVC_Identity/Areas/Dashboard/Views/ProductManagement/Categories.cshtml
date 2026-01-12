@@ -1,0 +1,45 @@
+﻿@using MVC_Identity.Models.DTOs
+@{
+    ViewData["Title"] = "Kategoriler";
+    Layout = "~/Views/Shared/_DashboardLayout.cshtml";
+}
+@model List<CategoryListDto>
+
+
+
+<div class="card mb-4">
+    <div class="card-header">
+        <h3 class="card-title">Kategoriler</h3>
+    </div>
+    <!-- /.card-header -->
+    <div class="card-body">
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th style="width: 10px">#</th>
+                    <th>Ana Kategori</th>
+                    <th>Kategori</th>
+                    <th>Açıklama</th>
+                    <th style="width: 40px">İşlemler</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var category in Model)
+                {
+                    <tr class="align-middle">
+                        <td>@category.Id</td>
+                        <td>@category.ParentCategory</td>
+                        <td>@category.Name</td>
+                        <td>@category.Description</td>
+                        <td><a href="/dashboard/category/categoryDetail/@category.Id"><button class="btn btn-success">Detay</button></a></td>
+                    </tr>
+
+                }
+
+
+            </tbody>
+        </table>
+    </div>
+   
+</div>
+<!-- /.card -->

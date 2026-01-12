@@ -1,0 +1,11 @@
+﻿@model MVC_Identity.Models.ViewModels.AccountingVM
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_DashboardLayout.cshtml";
+}
+
+<h1>Muhasebe sayfası</h1>
+<p>Aylık satış raporu: <strong>@Model.MonthlySalesTotal ₺</strong> </p>
+<p>Ayın en çok satılan ürünü: <strong>@Model.TopSellingProductName</strong></p>
+<p>KDV değeri:<strong>@Model.TopSellingProductVat %</strong></p>

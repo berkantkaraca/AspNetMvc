@@ -1,0 +1,50 @@
+﻿@model Cart
+@{
+    ViewData["Title"] = "MyCart";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    decimal totalPrice = 0;
+}
+
+<div class="row">
+    <div class="col-md-9">
+        <!--Ürünler-->
+        <table class="table table-hover">
+            <thead>
+                <tr>
+                    <th>Ürün Ad</th>
+                    <th>Fiyat</th>
+                    <th>Adet</th>
+                    <th>Ara Toplam</th>
+                </tr>
+            </thead>
+            <tbody>
+               @foreach (var sepet in Model._myCart)
+                {
+                    totalPrice += sepet.Value.SubTotal;
+                    <tr>
+                        <td>@sepet.Value.ProductName</td>
+                        <td>@sepet.Value.Price</td>
+                        <td>@sepet.Value.Quantity</td>
+                        <td>@sepet.Value.SubTotal</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+    <div class="col-md-3">
+        <!--Sipariş Özet-->
+        <div class="card">
+            <div class="card-body">
+                <h2>Toplam Tutar</h2>
+                <ul class="list-group">
+                    <li class="list-group-item">
+                        @totalPrice ₺
+                    </li>
+                </ul>
+                <div class="text-center mt-2">
+                    <a asp-action="CompleteCart" asp-controller="Home" class="btn btn-outline-success">Alışverişi Tamamla</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

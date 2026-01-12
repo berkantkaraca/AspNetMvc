@@ -16,4 +16,7 @@
   <Folder Name="/5-Identity/">
     <Project Path="5-Identity/MVC_Identity/MVC_Identity.csproj" />
   </Folder>
+  <Folder Name="/6-Identity2/">
+    <Project Path="6-Identity2/MVC_Identity/MVC_Identity.csproj" Id="794e8cea-353e-4ef6-a7ba-560fe4c37b00" />
+  </Folder>
 </Solution>

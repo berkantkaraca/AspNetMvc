@@ -1,0 +1,41 @@
+﻿@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_DashboardLayout.cshtml";
+}
+
+<!--begin::App Content Header-->
+<div class="app-content-header">
+    <!--begin::Container-->
+    <div class="container-fluid">
+        <!--begin::Row-->
+        <div class="row">
+            <div class="col-sm-6"><h3 class="mb-0">Human Resource</h3></div>
+            <div class="col-sm-6">
+                <ol class="breadcrumb float-sm-end">
+                    <li class="breadcrumb-item"><a href="#">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Index</li>
+                </ol>
+            </div>
+        </div>
+        <!--end::Row-->
+    </div>
+    <!--end::Container-->
+</div>
+<!--end::App Content Header-->
+
+<!--begin::App Content-->
+<div class="app-content">
+
+    <div class="col-12">
+        <div class="card card-danger card-outline mb-4">
+            <!--begin::Body-->
+            <div class="card-body">
+                <a class="btn btn-dark mb-2" href="/HumanResource/Home/PersonData">Özlük Bilgileri</a>
+                <a class="btn btn-dark mb-2" href="/HumanResource/Home/MonthlyReport">İşe Alım İlanları</a>
+                <a class="btn btn-dark mb-2" href="/HumanResource/Home/HireAdverts">Aylık Rapor</a>
+            </div>
+            <!--end::Body-->
+        </div>
+    </div>
+ </div>
+<!--end::App Content-->
